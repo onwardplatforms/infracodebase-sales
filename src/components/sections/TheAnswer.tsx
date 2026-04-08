@@ -24,6 +24,9 @@ export function TheAnswer() {
         <h2 className="text-2xl md:text-4xl lg:text-5xl font-semibold text-foreground leading-tight">
           The agent control plane for your cloud.
         </h2>
+        <p className="mt-3 text-base md:text-lg text-muted-foreground">
+          Designed for large, operationally complex, and heavily regulated organizations.
+        </p>
       </motion.div>
 
       <div className="flex-1 flex flex-col justify-center">
